@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Setup 2FA</h2>
+
+<p>Scan this QR code using Google Authenticator</p>
+
+<img src="{{ url_for('static', filename='qrcode.png') }}" width="250">
+
+<br><br>
+
+<a href="/">Back to Dashboard</a>
+
+{% endblock %}
